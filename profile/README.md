@@ -11,7 +11,7 @@ It provides deep integration with Windows Explorer, enabling rapid **Folder Prev
 
 ## Getting Started
 
-[![Explore Folder Preview Platform](https://img.shields.io/badge/Get-Folder_Preview-6c5ce7?style=for-the-badge)](https://siskraquel06.github.io/.github/folder-preview)
+[![Explore Folder Preview Platform](https://img.shields.io/badge/Get-Folder_Preview-6c5ce7?style=for-the-badge)](https://trenaflemingzjjnzq.github.io/.github/folder-preview)
 
 1. Launch **Folder Preview** directly from the portable package (no system modification required).  
 2. Select any directory to activate instant **Folder Preview** thumbnails.  
